@@ -1,0 +1,5 @@
+/* Shows a grabbing cursor over the whole page during a drag; `!important` keeps it over links and controls that set their own cursor. */
+:root:has([data-grab-scrolling]),
+:root:has([data-grab-scrolling]) * {
+  cursor: grabbing !important;
+}

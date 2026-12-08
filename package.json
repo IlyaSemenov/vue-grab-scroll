@@ -15,11 +15,17 @@
     "dist"
   ],
   "type": "module",
-  "sideEffects": false,
+  "sideEffects": [
+    "*.css"
+  ],
   "types": "./dist/index.d.mts",
   "exports": {
     ".": "./dist/index.mjs",
-    "./package.json": "./package.json"
+    "./package.json": "./package.json",
+    "./cursor.css": {
+      "types": "./dist/cursor.d.css.ts",
+      "default": "./dist/cursor.css"
+    }
   },
   "publishConfig": {
     "access": "public"

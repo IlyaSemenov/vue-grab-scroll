@@ -68,24 +68,26 @@ The composable also accepts a ref of either; a change applies from the next pres
 
 ### Showing a grabbing cursor
 
-To show a grabbing cursor during a drag, style the container's `data-grab-scrolling` attribute:
+To show a grabbing cursor across the whole page during a drag, import the package stylesheet once, such as in your application entry:
+
+```ts
+import "vue-grab-scroll/cursor.css"
+```
+
+In a global stylesheet that your bundler processes, use `@import` instead:
+
+```css
+@import "vue-grab-scroll/cursor.css";
+```
+
+The cursor changes only once a press becomes a drag, so a click does not change it.
+
+To style only the container instead, select its `data-grab-scrolling` attribute, which is present during a drag:
 
 ```css
 [data-grab-scrolling],
 [data-grab-scrolling] * {
   cursor: grabbing;
-}
-```
-
-The attribute appears only once a press becomes a drag, so a click does not change the cursor.
-
-When the mouse leaves the container during a drag, the cursor follows the elements under it.
-To keep the grabbing cursor outside the container, add this rule to a global stylesheet rather than a scoped `<style>`:
-
-```css
-:root:has([data-grab-scrolling]),
-:root:has([data-grab-scrolling]) * {
-  cursor: grabbing !important;
 }
 ```
 
