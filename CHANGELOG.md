@@ -1,5 +1,11 @@
 # vue-grab-scroll
 
+## 1.3.0
+
+### Minor Changes
+
+- b0b0115: Add the `vue-grab-scroll/cursor.css` stylesheet, which shows a grabbing cursor over the whole page during a drag.
+
 ## 1.2.0
 
 ### Minor Changes
